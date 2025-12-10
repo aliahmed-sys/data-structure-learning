@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Learn Data Structures - Visual Guide</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <h1 class="logo">📚 Data Structures Master</h1>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#beginner" class="nav-link">Beginner</a></li>
+                <li><a href="#intermediate" class="nav-link">Intermediate</a></li>
+                <li><a href="#advanced" class="nav-link">Advanced</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <div class="container">
+        <!-- Home Section -->
+        <section id="home" class="section active">
+            <div class="hero">
+                <h1>Master Data Structures</h1>
+                <p>Learn data structures from beginner to advanced with interactive visualizations and code examples</p>
+                <div class="language-selector">
+                    <label>Choose Language:</label>
+                    <select id="langSelect">
+                        <option value="python">Python</option>
+                        <option value="cpp">C++</option>
+                        <option value="c">C</option>
+                        <option value="java">Java</option>
+                    </select>
+                </div>
+            </div>
+            <div class="topics-grid">
+                <div class="topic-card" data-topic="array">
+                    <h3>Arrays</h3>
+                    <p>Beginner</p>
+                </div>
+                <div class="topic-card" data-topic="linkedlist">
+                    <h3>Linked Lists</h3>
+                    <p>Beginner</p>
+                </div>
+                <div class="topic-card" data-topic="stack">
+                    <h3>Stacks</h3>
+                    <p>Beginner</p>
+                </div>
+                <div class="topic-card" data-topic="queue">
+                    <h3>Queues</h3>
+                    <p>Beginner</p>
+                </div>
+                <div class="topic-card" data-topic="tree">
+                    <h3>Trees</h3>
+                    <p>Intermediate</p>
+                </div>
+                <div class="topic-card" data-topic="bst">
+                    <h3>Binary Search Trees</h3>
+                    <p>Intermediate</p>
+                </div>
+                <div class="topic-card" data-topic="heap">
+                    <h3>Heaps</h3>
+                    <p>Intermediate</p>
+                </div>
+                <div class="topic-card" data-topic="hashtable">
+                    <h3>Hash Tables</h3>
+                    <p>Advanced</p>
+                </div>
+                <div class="topic-card" data-topic="graph">
+                    <h3>Graphs</h3>
+                    <p>Advanced</p>
+                </div>
+                <div class="topic-card" data-topic="trie">
+                    <h3>Tries</h3>
+                    <p>Advanced</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Topic Content Sections -->
+        <section id="topic-content" class="section">
+            <button class="back-btn" onclick="showHome()">← Back to Home</button>
+            <div id="topic-header"></div>
+            <div class="content-wrapper">
+                <div class="visualization-panel">
+                    <h3>Visualization</h3>
+                    <canvas id="visualization-canvas"></canvas>
+                    <div class="controls" id="controls"></div>
+                </div>
+                <div class="explanation-panel">
+                    <h3>Explanation</h3>
+                    <div id="explanation"></div>
+                </div>
+            </div>
+            <div class="code-panel">
+                <h3>Code Examples</h3>
+                <div class="code-tabs">
+                    <button class="code-tab active" data-lang="python">Python</button>
+                    <button class="code-tab" data-lang="cpp">C++</button>
+                    <button class="code-tab" data-lang="c">C</button>
+                    <button class="code-tab" data-lang="java">Java</button>
+                </div>
+                <pre><code id="code-display"></code></pre>
+            </div>
+        </section>
+    </div>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <p>&copy; 2024 Copyrights Reserved to AliyTech</p>
+        </div>
+    </footer>
+
+    <script src="data-structures.js"></script>
+    <script src="visualizations.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
+
+
